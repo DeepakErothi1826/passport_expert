@@ -11,7 +11,6 @@ const NAV_LINKS = [
   { label: 'Process', href: '/#process' },
   { label: 'Guides', href: '/#guides' },
   { label: 'FAQ', href: '/#faq' },
-  { label: 'Contact', to: '/contact' },
 ];
 
 export function Navbar({ onBookConsultation }) {

@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { GUIDES, SERVICES } from '../data/services';
 
@@ -110,12 +109,6 @@ export function GuidesAndCtaSection({ onSelectService, onBookConsultation }) {
                   Book Free Consultation
                   <ArrowRight className="w-4 h-4" />
                 </button>
-                <Link
-                  to="/contact"
-                  className="min-h-[46px] px-6 rounded-lg border border-white/25 hover:bg-white/10 text-white font-semibold text-sm inline-flex items-center transition"
-                >
-                  Visit Contact Page
-                </Link>
               </div>
             </div>
           </div>

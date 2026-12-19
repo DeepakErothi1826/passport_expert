@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
 import { PhoneCall, MapPin, Clock3 } from 'lucide-react';
 import { Navbar } from '../components/Navbar';
 import { HeroSection } from '../components/HeroSection';
@@ -101,12 +100,6 @@ export function HomePage() {
                       </div>
                     </div>
                   ))}
-                  <Link
-                    to="/contact"
-                    className="inline-flex items-center gap-2 text-sm font-semibold text-orange-600 hover:text-orange-500 pt-1"
-                  >
-                    View Office Map &amp; Contact Page →
-                  </Link>
                 </div>
               </div>
 

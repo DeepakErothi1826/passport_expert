@@ -118,11 +118,6 @@ export function FaqFooterSection({ onSelectService }) {
                   </a>
                 </li>
                 <li>
-                  <Link to="/contact" className="hover:text-amber-400 transition">
-                    Contact &amp; Office Map
-                  </Link>
-                </li>
-                <li>
                   <Link to="/login" className="hover:text-amber-400 transition">
                     Client Login
                   </Link>

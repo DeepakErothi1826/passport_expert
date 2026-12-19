@@ -4,7 +4,6 @@ import { AuthProvider } from './context/AuthContext';
 import { ToastProvider } from './context/ToastContext';
 import { ProtectedRoute } from './components/ProtectedRoute';
 import { HomePage } from './pages/HomePage';
-import { ContactPage } from './pages/ContactPage';
 import { LoginPage } from './pages/LoginPage';
 import { DashboardPage } from './pages/DashboardPage';
 import { AdminPage } from './pages/AdminPage';
@@ -19,7 +18,6 @@ export default function App() {
           <BrowserRouter basename={basename}>
             <Routes>
               <Route path="/" element={<HomePage />} />
-              <Route path="/contact" element={<ContactPage />} />
               <Route path="/login" element={<LoginPage />} />
               <Route
                 path="/dashboard"
