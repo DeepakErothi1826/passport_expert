@@ -17,7 +17,7 @@ export function HeroSection({ onBookConsultation, onOpenAdvisor }) {
       {/* Full-bleed background photograph with directional navy gradient */}
       <div className="relative min-h-[560px] lg:min-h-[630px] flex items-center">
         <img
-          src="/images/hero-consultancy.jpg"
+          src={`${import.meta.env.BASE_URL}images/hero-consultancy.jpg`}
           alt="Indian travelers holding passports with Passport Expert guidance"
           className="absolute inset-0 w-full h-full object-cover object-right"
         />

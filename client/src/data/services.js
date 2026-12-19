@@ -1,3 +1,5 @@
+const asset = (path) => `${import.meta.env.BASE_URL}${path}`;
+
 export const OFFICE_INFO = {
   brand: 'Passport Expert',
   phoneDisplay: '+91 90824 14531',
@@ -28,7 +30,7 @@ export const SERVICES = [
     appointmentNote:
       'Applicants visit the nearest PSK or POPSK once for biometrics; we prepare your entire file and schedule the slot.',
     iconName: 'BookOpenCheck',
-    image: '/images/service-passport.jpg',
+    image: asset('images/service-passport.jpg'),
     subServices: [
       'Fresh Passport (Adult & Minor)',
       'Renewal / Pages Exhausted / Validity Expiry',
@@ -79,7 +81,7 @@ export const SERVICES = [
     appointmentNote:
       'Biometric & mobile-linking updates require an in-person Aadhaar Seva Kendra visit; address updates can be filed online.',
     iconName: 'Fingerprint',
-    image: '/images/service-civic.jpg',
+    image: asset('images/service-civic.jpg'),
     subServices: [
       'Name, DOB, Gender & Address Correction',
       'Mobile Number & Email Update Slot Prep',
@@ -121,7 +123,7 @@ export const SERVICES = [
     appointmentNote:
       'Handled completely online via Aadhaar e-KYC or neat physical form submission without office queues.',
     iconName: 'CreditCard',
-    image: '/images/service-passport.jpg',
+    image: asset('images/service-passport.jpg'),
     subServices: [
       'New PAN (Form 49A Resident / 49AA NRI)',
       'Name, Father’s Name, DOB & Signature Updates',
@@ -163,7 +165,7 @@ export const SERVICES = [
     appointmentNote:
       'Rules differ across MCD, NDMC, BMC, and State CRS offices; we prepare the complete affidavit and SDM file.',
     iconName: 'Baby',
-    image: '/images/service-civic.jpg',
+    image: asset('images/service-civic.jpg'),
     subServices: [
       'Newborn Registration & Child Name Addition',
       'Child or Parents’ Name Spelling Corrections',
@@ -206,7 +208,7 @@ export const SERVICES = [
     appointmentNote:
       'Both spouses and two witnesses visit the SDM office once on the confirmed appointment date.',
     iconName: 'HeartHandshake',
-    image: '/images/about-consultation.jpg',
+    image: asset('images/about-consultation.jpg'),
     subServices: [
       'SDM / Court Marriage Registration (Hindu & Special Act)',
       'Post-Marriage Name Change & Official Gazette',
@@ -249,7 +251,7 @@ export const SERVICES = [
     appointmentNote:
       'Includes complete SHO/SP verification document preparation to prevent address or tenant objections.',
     iconName: 'ShieldCheck',
-    image: '/images/service-passport.jpg',
+    image: asset('images/service-passport.jpg'),
     subServices: [
       'Passport Seva PCC (Work Permit, PR, Employment)',
       'Pending / Adverse Police Verification Resolution',
@@ -368,7 +370,7 @@ export const GUIDES = [
     title: 'Tatkaal vs. Normal Passport: Which One Fits Your Travel Date?',
     summary:
       'Understand the 3 mandatory ID proofs required for Tatkaal, when Annexure-F applies, and how post-police verification works.',
-    image: '/images/service-passport.jpg',
+    image: asset('images/service-passport.jpg'),
     serviceId: 'passport',
   },
   {
@@ -376,7 +378,7 @@ export const GUIDES = [
     title: 'How to Clear Police Verification Without Objections or Delays',
     summary:
       'Living in a rented flat or recently moved cities? Here are the exact landlord NOC and rent agreement rules SHO offices look for.',
-    image: '/images/about-consultation.jpg',
+    image: asset('images/about-consultation.jpg'),
     serviceId: 'pcc',
   },
   {
@@ -384,7 +386,7 @@ export const GUIDES = [
     title: 'Fixing Name & Date of Birth Mismatches Before Applying',
     summary:
       'A mismatch between Aadhaar, PAN, and 10th certificates is the #1 reason PSK counters put files on hold. Learn the clean fix order.',
-    image: '/images/service-civic.jpg',
+    image: asset('images/service-civic.jpg'),
     serviceId: 'aadhaar',
   },
 ];

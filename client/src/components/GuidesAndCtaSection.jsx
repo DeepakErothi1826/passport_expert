@@ -78,7 +78,7 @@ export function GuidesAndCtaSection({ onSelectService, onBookConsultation }) {
           <div className="rounded-3xl overflow-hidden bg-navy-900 text-white shadow-elevated grid lg:grid-cols-12">
             <div className="lg:col-span-5 relative min-h-[220px]">
               <img
-                src="/images/cta-window.jpg"
+                src={`${import.meta.env.BASE_URL}images/cta-window.jpg`}
                 alt="Traveler holding passport by airplane window"
                 loading="lazy"
                 className="w-full h-full object-cover"

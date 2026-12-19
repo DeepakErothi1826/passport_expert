@@ -103,17 +103,17 @@ export function FaqFooterSection({ onSelectService }) {
               </h3>
               <ul className="space-y-2 text-sm">
                 <li>
-                  <a href="/#home" className="hover:text-amber-400 transition">
+                  <a href={`${import.meta.env.BASE_URL}#home`} className="hover:text-amber-400 transition">
                     Home
                   </a>
                 </li>
                 <li>
-                  <a href="/#services" className="hover:text-amber-400 transition">
+                  <a href={`${import.meta.env.BASE_URL}#services`} className="hover:text-amber-400 transition">
                     All Services
                   </a>
                 </li>
                 <li>
-                  <a href="/#guides" className="hover:text-amber-400 transition">
+                  <a href={`${import.meta.env.BASE_URL}#guides`} className="hover:text-amber-400 transition">
                     Applicant Guides
                   </a>
                 </li>
