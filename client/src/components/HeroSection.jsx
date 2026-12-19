@@ -21,7 +21,7 @@ export function HeroSection({ onBookConsultation, onOpenAdvisor }) {
           alt="Indian travelers holding passports with Passport Expert guidance"
           width="1344"
           height="756"
-          fetchPriority="high"
+          fetchpriority="high"
           decoding="async"
           className="absolute inset-0 w-full h-full object-cover object-right"
         />
