@@ -43,7 +43,10 @@ export function GuidesAndCtaSection({ onSelectService, onBookConsultation }) {
                     <img
                       src={guide.image}
                       alt={guide.title}
+                      width="800"
+                      height="450"
                       loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                   </div>
@@ -77,9 +80,12 @@ export function GuidesAndCtaSection({ onSelectService, onBookConsultation }) {
           <div className="rounded-3xl overflow-hidden bg-navy-900 text-white shadow-elevated grid lg:grid-cols-12">
             <div className="lg:col-span-5 relative min-h-[220px]">
               <img
-                src={`${import.meta.env.BASE_URL}images/cta-window.jpg`}
+                src={`${import.meta.env.BASE_URL}images/cta-window.webp`}
                 alt="Traveler holding passport by airplane window"
+                width="900"
+                height="506"
                 loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover"
               />
               <div

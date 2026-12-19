@@ -51,9 +51,12 @@ export function AboutTrustBand({ onBookConsultation }) {
           {/* Right Candid Office Photograph */}
           <div className="lg:col-span-6 relative min-h-[280px] sm:min-h-[360px]">
             <img
-              src={`${import.meta.env.BASE_URL}images/about-consultation.jpg`}
+              src={`${import.meta.env.BASE_URL}images/about-consultation.webp`}
               alt="Passport Expert specialist reviewing document checklist with clients"
+              width="900"
+              height="675"
               loading="lazy"
+              decoding="async"
               className="w-full h-full object-cover"
             />
             <div

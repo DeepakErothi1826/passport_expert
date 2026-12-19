@@ -17,8 +17,12 @@ export function HeroSection({ onBookConsultation, onOpenAdvisor }) {
       {/* Full-bleed background photograph with directional navy gradient */}
       <div className="relative min-h-[560px] lg:min-h-[630px] flex items-center">
         <img
-          src={`${import.meta.env.BASE_URL}images/hero-consultancy.jpg`}
+          src={`${import.meta.env.BASE_URL}images/hero-consultancy.webp`}
           alt="Indian travelers holding passports with Passport Expert guidance"
+          width="1344"
+          height="756"
+          fetchPriority="high"
+          decoding="async"
           className="absolute inset-0 w-full h-full object-cover object-right"
         />
         {/* Left-to-right scrim for crisp readability matching GlobalPath reference */}

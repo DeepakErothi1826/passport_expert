@@ -17,9 +17,12 @@ export function TrustMetricsSection() {
           <div className="lg:col-span-5 flex justify-center">
             <div className="relative w-full max-w-sm rounded-2xl overflow-hidden border border-white/15 shadow-elevated aspect-square">
               <img
-                src={`${import.meta.env.BASE_URL}images/client-testimonial.jpg`}
+                src={`${import.meta.env.BASE_URL}images/client-testimonial.webp`}
                 alt="Verified Passport Expert client at airport terminal"
+                width="640"
+                height="640"
                 loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-navy-950/90 to-transparent">

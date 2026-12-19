@@ -1,27 +1,87 @@
-import { useState } from 'react';
+import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { PhoneCall, MapPin, Clock3 } from 'lucide-react';
 import { Navbar } from '../components/Navbar';
 import { HeroSection } from '../components/HeroSection';
 import { ServicesSection } from '../components/ServicesSection';
 import { AboutTrustBand } from '../components/AboutTrustBand';
-import { ServiceChecklistDrawer } from '../components/ServiceChecklistDrawer';
 import { ProcessSection } from '../components/ProcessSection';
 import { TrustMetricsSection } from '../components/TrustMetricsSection';
 import { GuidesAndCtaSection } from '../components/GuidesAndCtaSection';
-import { ConsultationForm } from '../components/ConsultationForm';
-import { ConsultationModal } from '../components/ConsultationModal';
 import { FaqFooterSection } from '../components/FaqFooterSection';
 import { WhatsAppButton } from '../components/WhatsAppButton';
 import { SERVICES, OFFICE_INFO } from '../data/services';
+
+const ConsultationForm = lazy(() =>
+  import('../components/ConsultationForm').then((m) => ({
+    default: m.ConsultationForm,
+  }))
+);
+const ServiceChecklistDrawer = lazy(() =>
+  import('../components/ServiceChecklistDrawer').then((m) => ({
+    default: m.ServiceChecklistDrawer,
+  }))
+);
+const ConsultationModal = lazy(() =>
+  import('../components/ConsultationModal').then((m) => ({
+    default: m.ConsultationModal,
+  }))
+);
+
+function DeferredConsultationForm({ defaultService }) {
+  const [visible, setVisible] = useState(false);
+  const ref = useRef(null);
+
+  useEffect(() => {
+    if (visible) return;
+    const el = ref.current;
+    if (!el || typeof IntersectionObserver === 'undefined') {
+      setVisible(true);
+      return;
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setVisible(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: '300px 0px' }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [visible]);
+
+  return (
+    <div ref={ref} className="min-h-[440px]">
+      {visible ? (
+        <Suspense
+          fallback={<div className="h-[440px] rounded-xl bg-slate-100 animate-pulse" />}
+        >
+          <ConsultationForm defaultService={defaultService} />
+        </Suspense>
+      ) : (
+        <div className="h-[440px] rounded-xl bg-slate-100 animate-pulse" aria-hidden="true" />
+      )}
+    </div>
+  );
+}
 
 export function HomePage() {
   const [selectedService, setSelectedService] = useState(null);
   const [consultOpen, setConsultOpen] = useState(false);
   const [prefillService, setPrefillService] = useState('');
+  const [drawerMounted, setDrawerMounted] = useState(false);
+  const [consultMounted, setConsultMounted] = useState(false);
+
+  const openService = (svc) => {
+    setDrawerMounted(true);
+    setSelectedService(svc);
+  };
 
   const openConsultation = (serviceTitle = '') => {
     setPrefillService(serviceTitle);
     setSelectedService(null);
+    setConsultMounted(true);
     setConsultOpen(true);
   };
 
@@ -32,10 +92,10 @@ export function HomePage() {
       <main className="flex-1">
         <HeroSection
           onBookConsultation={() => openConsultation('')}
-          onOpenAdvisor={(svc) => setSelectedService(svc || SERVICES[0])}
+          onOpenAdvisor={(svc) => openService(svc || SERVICES[0])}
         />
 
-        <ServicesSection onSelectService={(svc) => setSelectedService(svc)} />
+        <ServicesSection onSelectService={openService} />
 
         <AboutTrustBand onBookConsultation={() => openConsultation('')} />
 
@@ -44,7 +104,7 @@ export function HomePage() {
         <TrustMetricsSection />
 
         <GuidesAndCtaSection
-          onSelectService={(svc) => setSelectedService(svc)}
+          onSelectService={openService}
           onBookConsultation={() => openConsultation('')}
         />
 
@@ -110,27 +170,35 @@ export function HomePage() {
                 <p className="text-sm text-slate-500 mb-6">
                   Select your service and preferred time slot below.
                 </p>
-                <ConsultationForm defaultService={prefillService} />
+                <DeferredConsultationForm defaultService={prefillService} />
               </div>
             </div>
           </div>
         </section>
       </main>
 
-      <FaqFooterSection onSelectService={(svc) => setSelectedService(svc)} />
+      <FaqFooterSection onSelectService={openService} />
 
-      <ServiceChecklistDrawer
-        service={selectedService}
-        onClose={() => setSelectedService(null)}
-        onSelectService={(svc) => setSelectedService(svc)}
-        onApply={(serviceTitle) => openConsultation(serviceTitle)}
-      />
+      {drawerMounted && (
+        <Suspense fallback={null}>
+          <ServiceChecklistDrawer
+            service={selectedService}
+            onClose={() => setSelectedService(null)}
+            onSelectService={openService}
+            onApply={(serviceTitle) => openConsultation(serviceTitle)}
+          />
+        </Suspense>
+      )}
 
-      <ConsultationModal
-        open={consultOpen}
-        defaultService={prefillService}
-        onClose={() => setConsultOpen(false)}
-      />
+      {consultMounted && (
+        <Suspense fallback={null}>
+          <ConsultationModal
+            open={consultOpen}
+            defaultService={prefillService}
+            onClose={() => setConsultOpen(false)}
+          />
+        </Suspense>
+      )}
 
       <WhatsAppButton />
     </div>

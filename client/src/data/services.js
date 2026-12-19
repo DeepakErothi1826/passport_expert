@@ -1,11 +1,11 @@
-const asset = (path) => `${import.meta.env.BASE_URL}${path}`;
+﻿const asset = (path) => `${import.meta.env.BASE_URL}${path}`;
 
 export const OFFICE_INFO = {
   brand: 'Passport Expert',
   phoneDisplay: '+91 90824 14531',
   phoneHref: 'tel:+919082414531',
   whatsappNumber: '919082414531',
-  hours: 'Open Daily • 10:00 AM – 10:00 PM',
+  hours: 'Open Daily â€¢ 10:00 AM â€“ 10:00 PM',
   shortLocation: 'Antop Hill, Mumbai 400037',
   address:
     'Shinde House, Barkat Ali Dargah Rd, near Panchavati Bar, Jaikar Wadi, Nandkarni Park, Antop Hill, Mumbai, Maharashtra 400037',
@@ -26,11 +26,11 @@ export const SERVICES = [
     tagline: 'Fresh, Renewal, Tatkaal & Damaged Re-issue',
     description:
       'Complete Passport Seva form preparation, PSK / POPSK appointment slot booking, Tatkaal Annexure-F review, and pre-visit document checks.',
-    timeline: 'Normal: 15–25 Days | Tatkaal: 3–7 Working Days',
+    timeline: 'Normal: 15â€“25 Days | Tatkaal: 3â€“7 Working Days',
     appointmentNote:
       'Applicants visit the nearest PSK or POPSK once for biometrics; we prepare your entire file and schedule the slot.',
     iconName: 'BookOpenCheck',
-    image: asset('images/service-passport.jpg'),
+    image: asset('images/service-passport.webp'),
     subServices: [
       'Fresh Passport (Adult & Minor)',
       'Renewal / Pages Exhausted / Validity Expiry',
@@ -59,7 +59,7 @@ export const SERVICES = [
         items: [
           'Original Old Passport + self-attested copy of first & last two pages',
           'Police FIR Copy + Annexure-F Affidavit (Lost / Damaged)',
-          'Annexure-D & both parents’ passports (Minor applications)',
+          'Annexure-D & both parentsâ€™ passports (Minor applications)',
         ],
       },
     ],
@@ -77,11 +77,11 @@ export const SERVICES = [
     tagline: 'New Enrolment, Biometric & Address Updates',
     description:
       'UIDAI-compliant document verification, address update filing, Seva Kendra appointment scheduling, and PVC card or e-Aadhaar support.',
-    timeline: 'Demographic: 5–15 Days | Biometric: 15–30 Days',
+    timeline: 'Demographic: 5â€“15 Days | Biometric: 15â€“30 Days',
     appointmentNote:
       'Biometric & mobile-linking updates require an in-person Aadhaar Seva Kendra visit; address updates can be filed online.',
     iconName: 'Fingerprint',
-    image: asset('images/service-civic.jpg'),
+    image: asset('images/service-civic.webp'),
     subServices: [
       'Name, DOB, Gender & Address Correction',
       'Mobile Number & Email Update Slot Prep',
@@ -119,16 +119,16 @@ export const SERVICES = [
     tagline: 'New PAN (49A/49AA), Corrections & Reprint',
     description:
       'NSDL & UTIITSL filing for fresh resident or NRI PAN cards, spelling or father-name corrections, Aadhaar linking, and duplicate card reprints.',
-    timeline: 'e-PAN: 3–5 Working Days | Physical Card: 10–15 Days',
+    timeline: 'e-PAN: 3â€“5 Working Days | Physical Card: 10â€“15 Days',
     appointmentNote:
       'Handled completely online via Aadhaar e-KYC or neat physical form submission without office queues.',
     iconName: 'CreditCard',
-    image: asset('images/service-passport.jpg'),
+    image: asset('images/service-passport.webp'),
     subServices: [
       'New PAN (Form 49A Resident / 49AA NRI)',
-      'Name, Father’s Name, DOB & Signature Updates',
+      'Name, Fatherâ€™s Name, DOB & Signature Updates',
       'Lost / Damaged PAN Physical Card Reprint',
-      'Aadhaar–PAN Linking & Inoperative PAN Fix',
+      'Aadhaarâ€“PAN Linking & Inoperative PAN Fix',
     ],
     checklist: [
       {
@@ -161,14 +161,14 @@ export const SERVICES = [
     tagline: 'New Registration, Corrections & Delayed Entry',
     description:
       'Municipal Corporation & CRS portal filing, clerical name or date spelling corrections, NABC procurement, and SDM-ordered delayed registrations.',
-    timeline: 'Correction: 10–21 Days | Delayed Entry: 25–45 Days',
+    timeline: 'Correction: 10â€“21 Days | Delayed Entry: 25â€“45 Days',
     appointmentNote:
       'Rules differ across MCD, NDMC, BMC, and State CRS offices; we prepare the complete affidavit and SDM file.',
     iconName: 'Baby',
-    image: asset('images/service-civic.jpg'),
+    image: asset('images/service-civic.webp'),
     subServices: [
       'Newborn Registration & Child Name Addition',
-      'Child or Parents’ Name Spelling Corrections',
+      'Child or Parentsâ€™ Name Spelling Corrections',
       'Delayed Birth Registration (>1 Year) via SDM Order',
       'Non-Availability Certificate (NABC) for PR / Visas',
     ],
@@ -177,7 +177,7 @@ export const SERVICES = [
         category: 'Standard Registration / Correction',
         items: [
           'Hospital Discharge Slip / Birth Summary',
-          'Parents’ Aadhaar Cards & Marriage Proof',
+          'Parentsâ€™ Aadhaar Cards & Marriage Proof',
           'School Leaving / 10th Certificate (for adult corrections)',
         ],
       },
@@ -204,11 +204,11 @@ export const SERVICES = [
     tagline: 'SDM Registration, Gazette Name Change & Apostille',
     description:
       'Hindu & Special Marriage Act registration at the SDM office, official Gazette name-change filing, and MEA Apostille for dependent visas.',
-    timeline: 'SDM Certificate: 7–15 Days | Gazette: 20–35 Days',
+    timeline: 'SDM Certificate: 7â€“15 Days | Gazette: 20â€“35 Days',
     appointmentNote:
       'Both spouses and two witnesses visit the SDM office once on the confirmed appointment date.',
     iconName: 'HeartHandshake',
-    image: asset('images/about-consultation.jpg'),
+    image: asset('images/about-consultation.webp'),
     subServices: [
       'SDM / Court Marriage Registration (Hindu & Special Act)',
       'Post-Marriage Name Change & Official Gazette',
@@ -247,11 +247,11 @@ export const SERVICES = [
     tagline: 'Passport PCC, Clearance & Legal Affidavits',
     description:
       'Police Clearance Certificate (PCC) filing for overseas jobs, PR, or study permits, plus pending police verification resolution and legal affidavits.',
-    timeline: 'PSK PCC: 7–18 Working Days (Depends on Police Report)',
+    timeline: 'PSK PCC: 7â€“18 Working Days (Depends on Police Report)',
     appointmentNote:
       'Includes complete SHO/SP verification document preparation to prevent address or tenant objections.',
     iconName: 'ShieldCheck',
-    image: asset('images/service-passport.jpg'),
+    image: asset('images/service-passport.webp'),
     subServices: [
       'Passport Seva PCC (Work Permit, PR, Employment)',
       'Pending / Adverse Police Verification Resolution',
@@ -346,19 +346,19 @@ export const TRUST_METRICS = [
 export const TESTIMONIALS = [
   {
     name: 'Vikramaditya Mehta',
-    location: 'South Delhi • Tatkaal Passport',
+    location: 'South Delhi â€¢ Tatkaal Passport',
     quote:
       'My passport got water-damaged five days before a work trip to Dubai. Their desk spotted the exact Annexure-F requirement, booked a next-morning PSK slot, and I received the new booklet in four working days.',
   },
   {
     name: 'Ananya Krishnan',
-    location: 'Bengaluru • Marriage Certificate & Apostille',
+    location: 'Bengaluru â€¢ Marriage Certificate & Apostille',
     quote:
-      'We needed an SDM marriage certificate and MEA Apostille for a German dependent visa. Every witness affidavit and photo size was checked beforehand—one visit to the SDM office and done.',
+      'We needed an SDM marriage certificate and MEA Apostille for a German dependent visa. Every witness affidavit and photo size was checked beforehandâ€”one visit to the SDM office and done.',
   },
   {
     name: 'Harpreet Singh Gill',
-    location: 'Chandigarh • Birth Correction & PCC',
+    location: 'Chandigarh â€¢ Birth Correction & PCC',
     quote:
       'A one-letter spelling mismatch between my birth certificate and passport held up my PR file. They handled the Gazette notification, corrected the record, and saw my PCC through cleanly.',
   },
@@ -370,7 +370,7 @@ export const GUIDES = [
     title: 'Tatkaal vs. Normal Passport: Which One Fits Your Travel Date?',
     summary:
       'Understand the 3 mandatory ID proofs required for Tatkaal, when Annexure-F applies, and how post-police verification works.',
-    image: asset('images/service-passport.jpg'),
+    image: asset('images/service-passport.webp'),
     serviceId: 'passport',
   },
   {
@@ -378,7 +378,7 @@ export const GUIDES = [
     title: 'How to Clear Police Verification Without Objections or Delays',
     summary:
       'Living in a rented flat or recently moved cities? Here are the exact landlord NOC and rent agreement rules SHO offices look for.',
-    image: asset('images/about-consultation.jpg'),
+    image: asset('images/about-consultation.webp'),
     serviceId: 'pcc',
   },
   {
@@ -386,7 +386,7 @@ export const GUIDES = [
     title: 'Fixing Name & Date of Birth Mismatches Before Applying',
     summary:
       'A mismatch between Aadhaar, PAN, and 10th certificates is the #1 reason PSK counters put files on hold. Learn the clean fix order.',
-    image: asset('images/service-civic.jpg'),
+    image: asset('images/service-civic.webp'),
     serviceId: 'aadhaar',
   },
 ];
@@ -398,7 +398,7 @@ export const FAQS = [
   },
   {
     q: 'What is the difference between Normal and Tatkaal Passport processing?',
-    a: 'Normal applications usually take 15–25 working days including standard police verification. Tatkaal is meant for urgent travel (typically 3–7 working days after your PSK visit) and requires 3 prescribed identity proofs including Aadhaar, plus Annexure-F where applicable.',
+    a: 'Normal applications usually take 15â€“25 working days including standard police verification. Tatkaal is meant for urgent travel (typically 3â€“7 working days after your PSK visit) and requires 3 prescribed identity proofs including Aadhaar, plus Annexure-F where applicable.',
   },
   {
     q: 'Do I have to visit the PSK, Aadhaar Kendra, or SDM office in person?',

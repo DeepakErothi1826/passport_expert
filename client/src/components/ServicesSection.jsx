@@ -49,7 +49,10 @@ export function ServicesSection({ onSelectService }) {
                 <img
                   src={svc.image}
                   alt={svc.title}
+                  width="800"
+                  height="450"
                   loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-navy-950/65 via-transparent to-transparent" />
